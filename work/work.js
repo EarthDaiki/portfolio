@@ -19,6 +19,14 @@ const works = [
         aiStatus: "noAi"
     },
     {
+        title: "MILO",
+        img: "",
+        thumbnailLabel: "Still Under Development",
+        href: "/work/milo/milo.html",
+        tech: [],
+        aiStatus: "noAi"
+    },
+    {
         title: "Security Camera",
         img: "/images/security_camera/earth-daiki-camera-thumbnail.png",
         href: "/work/security_camera/security_camera.html",
