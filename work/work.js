@@ -2,22 +2,22 @@ window.addEventListener("load", adjustZigZag);
 window.addEventListener("resize", adjustZigZag);
 
 const works = [
-    {
-        title: "RPG Game",
-        img: "",
-        thumbnailLabel: "Development Suspended",
-        href: "/work/rpg_game/rpg_game.html",
-        tech: ["ue", "cpp"],
-        aiStatus: "noAi"
-    },
-    {
-        title: "Old House",
-        img: "",
-        thumbnailLabel: "Development Suspended",
-        href: "/work/old_house/old_house.html",
-        tech: ["ue", "cpp"],
-        aiStatus: "noAi"
-    },
+    // {
+    //     title: "RPG Game",
+    //     img: "",
+    //     thumbnailLabel: "Development Suspended",
+    //     href: "/work/rpg_game/rpg_game.html",
+    //     tech: ["ue", "cpp"],
+    //     aiStatus: "noAi"
+    // },
+    // {
+    //     title: "Old House",
+    //     img: "",
+    //     thumbnailLabel: "Development Suspended",
+    //     href: "/work/old_house/old_house.html",
+    //     tech: ["ue", "cpp"],
+    //     aiStatus: "noAi"
+    // },
     {
         title: "MILO",
         img: "",
@@ -40,14 +40,14 @@ const works = [
         tech: ["python", "aws", "spotify"],
         aiStatus: "noAi"
     },
-    {
-        title: "AI Agent: Minefia",
-        img: "",
-        thumbnailLabel: "Development Suspended",
-        href: "/work/minefia/minefia.html",
-        tech: ["react", "rust"],
-        aiStatus: "noAi"
-    },
+    // {
+    //     title: "AI Agent: Minefia",
+    //     img: "",
+    //     thumbnailLabel: "Development Suspended",
+    //     href: "/work/minefia/minefia.html",
+    //     tech: ["react", "rust"],
+    //     aiStatus: "noAi"
+    // },
     {
         title: "AI To-Do App: Minefia Task XP",
         img: "/images/task_xp/thumbnail.png",
