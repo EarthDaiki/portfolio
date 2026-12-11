@@ -4,6 +4,24 @@
     gap: 40px;
 }
 
+.work-page main > .info-container .title::before,
+.work-page main > .info-container .title::after {
+    display: none;
+}
+
+.work-page main > .info-container > .title {
+    width: 100%;
+    max-width: 75ch;
+    margin-inline: auto;
+    justify-content: flex-start;
+}
+
+.work-page main > .info-container {
+    margin-top: 64px;
+    padding: 0;
+    border: 0;
+}
+
 a.work-link {
     width: 47%;
 }

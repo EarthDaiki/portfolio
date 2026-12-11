@@ -30,7 +30,11 @@
             <div class="text-section">
                 <ul>
                     <li><strong>Project Type:</strong> Senior Engineering Design Project (Team Project)</li>
-                    <li><strong>AI-Assisted Development:</strong> No AI-generated code; AI tools were used for research support.</li>
+                    <li><strong>Team Size:</strong> 5</li>
+                    <li><strong>University:</strong> Seattle Pacific University</li>
+                    <li><strong>Project Status:</strong> In Development</li>
+                    <li><strong>My Role:</strong> Computer Vision and Object Tracking</li>
+                    <li><strong>AI-Assisted Development:</strong> <span data-shared-icon="noAi" data-icon-size="small" aria-hidden="true"></span> No AI-generated code; AI tools were used for research support.</li>
                     <li>Demo Video: Not yet available.</li>
                 </ul>
             </div>
@@ -42,9 +46,66 @@
             <div class="text-section">
                 <ul>
                     <li>MILO is a home assistant robot being developed as a senior design project at Seattle Pacific University.</li>
-                    <li>The project aims to combine autonomous navigation, computer vision, voice interaction, and robotic manipulation to assist users with everyday household tasks.</li>
-                    <li>My primary responsibility is researching, developing, and evaluating computer vision and object tracking capabilities for the robot.</li>
-                    <li>Dataset testing is complete, and implementation of the selected vision and tracking configuration is now underway.</li>
+                    <li>It aims to assist with everyday household tasks by combining autonomous navigation, computer vision, voice interaction, and robotic manipulation.</li>
+                </ul>
+            </div>
+            <hr class="border-line">
+        </section>
+
+        <section class="architecture-container">
+            <h3 class="title">How MILO Works</h3>
+            <div class="text-section">
+                <div class="element">
+                    <h3>Voice Interaction</h3>
+                    <ul>
+                        <li>Speech recognition converts spoken commands into text.</li>
+                        <li>A large language model interprets user requests.</li>
+                        <li>Text-to-speech provides spoken responses.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>Computer Vision</h3>
+                    <ul>
+                        <li>A camera captures images of the surrounding environment.</li>
+                        <li>YOLO26n detects objects in each video frame.</li>
+                        <li>BoT-SORT tracks detected objects and maintains their identities across frames.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>Navigation and Spatial Awareness</h3>
+                    <ul>
+                        <li>Depth cameras and LiDAR are planned to provide information about the environment.</li>
+                        <li>ROS 2 is planned for autonomous navigation and communication between robot subsystems.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>Robotic Manipulation</h3>
+                    <ul>
+                        <li>A robotic arm is planned to let MILO interact with physical objects.</li>
+                        <li>A microcontroller will handle low-level sensor and motor control.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>Mobile Application</h3>
+                    <ul>
+                        <li>A mobile application is planned as an additional interface for interacting with the robot.</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-line">
+        </section>
+
+        <section class="overview-container">
+            <h3 class="title">My Role &amp; Contributions</h3>
+            <div class="text-section">
+                <p>My primary responsibility is developing and evaluating the computer vision and object tracking system.</p>
+                <ul>
+                    <li>Researched object detection and multi-object tracking models.</li>
+                    <li>Benchmarked tracking configurations using the OVIS and JRDB datasets.</li>
+                    <li>Evaluated tracking accuracy, processing speed, and object ID switches.</li>
+                    <li>Selected a computer vision configuration balancing tracking accuracy and processing speed.</li>
+                    <li>Started implementing the selected vision pipeline for the NVIDIA Jetson Orin Nano.</li>
+                    <li>Prepared structured JSON output for future communication with other robot subsystems.</li>
                 </ul>
             </div>
             <hr class="border-line">
@@ -53,13 +114,21 @@
         <section class="key-features-container">
             <h3 class="title">Key Features</h3>
             <div class="text-section">
-                <ul>
-                    <li>Object detection with YOLO26n TensorRT FP16 using NMS-free inference, paired with BoT-SORT.</li>
-                    <li>BoT-SORT uses Global Motion Compensation (GMC) enabled and Re-Identification (ReID) disabled.</li>
-                    <li>Planned integration of depth sensing and LiDAR for spatial awareness and autonomous navigation.</li>
-                    <li>Planned voice interaction using speech recognition, a large language model, and text-to-speech.</li>
-                    <li>Planned robotic arm and mobile application integration for household assistance and user interaction.</li>
-                </ul>
+                <div class="element">
+                    <h3>Selected Computer Vision Configuration</h3>
+                    <ul>
+                        <li>YOLO26n object detection with TensorRT FP16 and NMS-free inference.</li>
+                        <li>BoT-SORT multi-object tracking with Global Motion Compensation (GMC) enabled and Re-Identification (ReID) disabled.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>Planned Robot Features</h3>
+                    <ul>
+                        <li>Autonomous indoor navigation with depth sensing and LiDAR.</li>
+                        <li>Voice interaction using speech recognition, a large language model, and text-to-speech.</li>
+                        <li>Robotic arm and mobile application integration.</li>
+                    </ul>
+                </div>
             </div>
             <hr class="border-line">
         </section>
@@ -72,7 +141,7 @@
                     <li><strong>Computer Vision:</strong> Ultralytics YOLO26n, OpenCV</li>
                     <li><strong>Object Tracking:</strong> BoT-SORT (GMC enabled, ReID disabled)</li>
                     <li><strong>Inference Optimization:</strong> TensorRT FP16 with NMS-free inference</li>
-                    <li><strong>Computing Platforms:</strong> NVIDIA Jetson Orin Nano</li>
+                    <li><strong>Computing Platform:</strong> NVIDIA Jetson Orin Nano</li>
                     <li><strong>Development Environment:</strong> Linux, Docker, Git</li>
                     <li><strong>Planned Robotics Integration:</strong> ROS 2, LiDAR, depth cameras, Teensy microcontroller</li>
                     <li><strong>Simulation:</strong> NVIDIA Isaac Sim; Gazebo under consideration for arm development</li>
@@ -89,7 +158,6 @@
                     <ul>
                         <li>Process images or video frames with YOLO26n TensorRT FP16 using NMS-free inference.</li>
                         <li>Pass detections to BoT-SORT with GMC enabled and ReID disabled to maintain object IDs across frames.</li>
-                        <li>Implement the selected pipeline and integrate it with the robot subsystems.</li>
                         <li>Prepare structured JSON output for future communication with other robot subsystems.</li>
                     </ul>
                 </div>
@@ -137,9 +205,9 @@
                     <div class="child-element">
                         <h4>Approach:</h4>
                         <ul>
-                            <li>Dataset testing of tracker and configuration options on OVIS and JRDB is complete.</li>
-                            <li>The selected implementation uses BoT-SORT with GMC enabled and ReID disabled.</li>
-                            <li>Dataset evaluation measured HOTA, FPS, and ID switches.</li>
+                            <li>Completed dataset testing of tracker and configuration options using OVIS and JRDB.</li>
+                            <li>Selected BoT-SORT with GMC enabled and ReID disabled.</li>
+                            <li>Measured tracking performance using HOTA, FPS, and ID switches.</li>
                         </ul>
                     </div>
                 </div>
@@ -167,12 +235,41 @@
             <h3 class="title">Result / Outcome</h3>
             <div class="text-section">
                 <ul>
-                    <li>Completed dataset testing and selected YOLO26n TensorRT FP16 with NMS-free inference and BoT-SORT (GMC enabled, ReID disabled) for implementation.</li>
-                    <li><strong>OVIS:</strong> 73.46 FPS and 41.64% HOTA with the selected configuration.</li>
-                    <li><strong>JRDB:</strong> 134.80 FPS and 35.96% HOTA with the selected configuration.</li>
-                    <li>These are dataset benchmark results, not end-to-end performance on the robot.</li>
-                    <li>Implementation is now underway; next steps include embedded hardware validation, depth integration, and testing on the physical robot.</li>
+                    <li>Dataset testing is complete, and YOLO26n TensorRT FP16 with NMS-free inference and BoT-SORT (GMC enabled, ReID disabled) was selected for implementation.</li>
+                    <li><strong>OVIS:</strong> 73.46 FPS and 41.64% HOTA.</li>
+                    <li><strong>JRDB:</strong> 134.80 FPS and 35.96% HOTA.</li>
+                    <li>These are dataset benchmark results, not end-to-end performance on the physical robot.</li>
                 </ul>
+            </div>
+            <hr class="border-line">
+        </section>
+
+        <section class="overview-container">
+            <h3 class="title">Current Development Status</h3>
+            <div class="text-section">
+                <div class="element">
+                    <h3>Completed</h3>
+                    <ul>
+                        <li>Object detection and tracking research.</li>
+                        <li>Dataset testing using OVIS and JRDB.</li>
+                        <li>Tracking configuration evaluation and selection.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>In Progress</h3>
+                    <ul>
+                        <li>Implementation of the selected computer vision pipeline.</li>
+                        <li>Preparation for embedded deployment and subsystem integration.</li>
+                    </ul>
+                </div>
+                <div class="element">
+                    <h3>Next Steps</h3>
+                    <ul>
+                        <li>Validate performance on the NVIDIA Jetson Orin Nano.</li>
+                        <li>Integrate depth sensing and test the vision system on the physical robot.</li>
+                        <li>Support integration with other robot subsystems.</li>
+                    </ul>
+                </div>
             </div>
             <hr class="border-line">
         </section>

@@ -67,7 +67,7 @@ const works = [
         title: "Minefia Audio",
         img: "",
         thumbnailLabel: "Still Under Development",
-        href: "/work/audio_transcript/audio_transcript.html",
+        href: "/work/minefia_audio/minefia_audio.html",
         tech: ["react", "rust"],
         aiStatus: "aiUsed"
     },

@@ -2,7 +2,7 @@ function displayHeader() {
     const header = document.getElementById("header-container");
 
     header.innerHTML = `
-    <h1>Daiki's Portfoilo</h1>
+    <h1>Daiki's Portfolio</h1>
     <nav>
         <ul class="nav-list">
             <li><a href="/home/home.html">Home</a></li>

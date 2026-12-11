@@ -4,9 +4,23 @@ const imageSets = {
         files: [
         ]
     },
+    milo: {
+        basePath: "/images/milo/",
+        files: [
+            "diagram.png",
+            "milo.png"
+        ]
+    },
+    minefia_audio: {
+        basePath: "/images/minefia_audio/",
+        files: [
+            "local_page.png"
+        ]
+    },
     task_xp_iphone: {
         basePath: "/images/task_xp_iphone/",
         files: [
+            "home.png"
         ]
     },
     task_xp: {
@@ -100,6 +114,12 @@ const videoSets = {
         basePath: "/videos/",
         files: [
             "clip_ask_ai.mp4",
+        ]
+    },
+    minefia_audio: {
+        basePath: "/videos/",
+        files: [
+            "minefia_audio_online_demo.mp4",
         ]
     }
 }
